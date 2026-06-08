@@ -20,5 +20,5 @@ This project analyzes financial transaction data and identifies key business tre
 - Continuously monitor refund-related KPIs to minimize revenue loss and operational risk.
 
   ## Files
-  Grynets_Fintech_Project.xlsx
-  Аналіз транзакційних даних.pptx
+  - Grynets_Fintech_Project.xlsx
+  - Аналіз транзакційних даних.pptx
